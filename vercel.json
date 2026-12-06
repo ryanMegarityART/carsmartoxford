@@ -1,0 +1,13 @@
+{
+  "ignoreCommand": "node scripts/vercel-ignore-build.mjs",
+  "git": {
+    "deploymentEnabled": {
+      "task/**": false,
+      "fix/**": false,
+      "perf/**": false,
+      "claude/**": false,
+      "agent/**": false,
+      "factory-screenshots": false
+    }
+  }
+}
